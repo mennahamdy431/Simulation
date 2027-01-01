@@ -1,0 +1,11 @@
+measure,1,2,3,4
+served_inside_pct,14.852,8.985,6.325,4.762
+drive_in_service,2.318,2.318,2.319,2.319
+inside_service,2.324,2.319,2.316,2.318
+drive_in_wait,0.946,1.998,3.049,4.075
+inside_wait,0.522,0.512,0.486,0.48
+longest_inside_queue,2.215,1.945,1.735,1.615
+inside_chance_of_waiting_pct,22.163,21.569,20.601,20.136
+inside_idle_pct,85.071,90.809,93.417,94.915
+average_gap,2.35,2.35,2.35,2.35
+average_service,2.318,2.318,2.318,2.318
